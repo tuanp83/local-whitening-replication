@@ -1,5 +1,7 @@
 # Replication files: Local Whitening: Inference under Spatial Unit Roots and Smooth Confounding
 
+Public repository: https://github.com/tuanp83/local-whitening-replication
+
 Python 3.9 or later with numpy and scipy (versions used: `requirements.txt`). All random seeds are fixed. The folders `results/` and `tables/` hold the output; create them if they do not exist. Run every script from the folder `code/` and redirect its output to the file in `results/` named in the table, then run `make_tables.py`. Only `geo_water.py` and `geo_path.py`, whose output is included in `data/`, also need geopandas and shapely 2.
 
 | Output | Script |
