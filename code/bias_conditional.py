@@ -1,4 +1,4 @@
-"""Bias of the regression on x alone given x, k=1, square lattices: confounder 3 sin(3 s1)cos(2 s2) of Table 1 in x and y, stochastic parts fractional fields with exponent H that are independent of it (Section 5.3).
+"""Bias of the regression on x alone given x, k=1, square lattices: confounder 3 sin(3 s1)cos(2 s2) of Table 2 in x and y, stochastic parts fractional fields with exponent H that are independent of it (Section 5.3).
 For every n, relative to the standard error: the systematic part, from mu and m, and the standard deviation over draws of x of the part due to the stochastic component of x (exact moments, no simulation)."""
 import numpy as np
 from designs import *; from lw import *

@@ -1,6 +1,6 @@
 """Relative systematic bias of the pooled estimator of the neighbour coefficient in the regression on (x,Wx) when x and u share a smooth function that does not depend on their
 stochastic parts, from the expected moments. Square lattice, four nearest neighbours, k=1, q=12. all: every site of I_n; interior: only sites for which no predecessor, nor the site
-itself, has a neighbourhood in W that is cut by the boundary, so that TW annihilates polynomials of degree one (condition (ii) of Proposition 2 with p=k)."""
+itself, has a neighbourhood in W that is cut by the boundary, so that TW annihilates polynomials of degree one (condition (ii) of Proposition 1 with p=k)."""
 from lib import *; from lw import *; from designs import K_h,sites
 print("H|n|sites|n kept|bias/sd of theta|log slope in n|predicted")
 for H in (.5,.75):

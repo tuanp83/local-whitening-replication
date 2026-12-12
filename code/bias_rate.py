@@ -1,4 +1,4 @@
-"""Relative bias of the pooled estimator in the regression on x alone when x and u share a smooth function m that does not depend on their stochastic parts (Proposition 3).
+"""Relative bias of the pooled estimator in the regression on x alone when x and u share a smooth function m that does not depend on their stochastic parts (Theorem 3(a)).
 bias/sd ~ |Tm|^2/{sum_ij Omega_ij^2 + 2 (Tm)'Omega(Tm)}^{1/2}; predicted order lambda^{(d-4(k+1)+2Hx+2Hu)/2}. Lattices in two and three dimensions."""
 from lib import *; from lw import *; from designs import K_h
 import itertools

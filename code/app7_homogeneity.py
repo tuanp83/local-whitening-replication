@@ -6,6 +6,8 @@ from order import QK,dist; from lw import *; from lib import lbm_cov; from scipy
 PJ={int(float(q[0])):list(map(float,q[2:4])) for q in csv.reader(open('../data/Chetty_Data_proj.csv'))}; cz=A[:,0].astype(int); Pj=np.array([PJ[c] for c in cz])
 ad=list(csv.reader(open('../data/CZadj_matrix.csv'))); ai=[int(float(v)) for v in ad[0][1:]]; M=np.array([[float(v or 0) for v in q[1:]] for q in ad[1:]]); pos={c:i for i,c in enumerate(ai)}; ix=[pos[c] for c in cz]; M=M[np.ix_(ix,ix)]; np.fill_diagonal(M,0); M=(M>0)*1.
 KH={q.split("|")[0]:int(q.split("|")[2]) for q in open('../results/app4_order.txt') if q.count("|")>5 and not q.startswith("#")}
+import os
+if os.environ.get('ORDERS')=='34': KH={q.split('|')[0]:int(q.split('|')[2]) for q in open('../results/app6_order3.txt')}  # orders chosen from {3,4} (app6_order3.py)
 z=lambda a:((a-a.mean())/a.std(ddof=1))[:,None]; B=2000; rng=np.random.default_rng(707)
 def Q(TY,TX,g,Ks):
     b=[];v=[]

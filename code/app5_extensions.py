@@ -8,6 +8,8 @@ from order import QK,dist; from lw import *; from cscpc import *; from app_taila
 PJ={int(float(q[0])):list(map(float,q[2:4])) for q in csv.reader(open('../data/Chetty_Data_proj.csv'))}; cz=A[:,0].astype(int); Pj=np.array([PJ[c] for c in cz])
 ad=list(csv.reader(open('../data/CZadj_matrix.csv'))); ai=[int(float(v)) for v in ad[0][1:]]; M=np.array([[float(v or 0) for v in q[1:]] for q in ad[1:]]); pos={c:i for i,c in enumerate(ai)}; ix=[pos[c] for c in cz]; M=M[np.ix_(ix,ix)]; np.fill_diagonal(M,0); M=(M>0)*1.
 KH={q.split("|")[0]:int(q.split("|")[2]) for q in open('../results/app4_order.txt') if q.count("|")>5 and not q.startswith("#")}
+import os
+if os.environ.get('ORDERS')=='34': KH={q.split('|')[0]:int(q.split('|')[2]) for q in open('../results/app6_order3.txt')}  # orders chosen from {3,4} (app6_order3.py)
 z=lambda a:((a-a.mean())/a.std(ddof=1))[:,None]; cr=stats.t.ppf(.975,8); AN=.5773+np.arange(4)*np.pi/2
 hav=lambda L:(lambda p,l:2*6371*np.arcsin(np.sqrt(np.clip(np.sin((p[:,None]-p)/2)**2+np.cos(p)[:,None]*np.cos(p)*np.sin((l[:,None]-l)/2)**2,0,1))))(np.radians(L[:,0]),np.radians(L[:,1]))
 def nugget(x,D):

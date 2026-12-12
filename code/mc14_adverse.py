@@ -1,4 +1,4 @@
-"""Confounders constructed against the test as in the proof of Theorem 2(b), on square lattices. x is Levy-Brownian motion, u is Levy-Brownian motion (H=1/2) or a unit root driven by an
+"""Confounders constructed against the test as in the proof of Corollary 1, on square lattices. x is Levy-Brownian motion, u is Levy-Brownian motion (H=1/2) or a unit root driven by an
 exponential field with range .15 on the map (H=2). For the filter of order k the function m has derivatives of order k+1 that are bounded by f times those of 3 sin(3 s1) cos(2 s2).
 m interpolates, by a trigonometric polynomial of frequency at most a fraction c of the Nyquist frequency, the block weights of the estimator scaled to the same bias in every block; c is the value in
 {1,.7,.5,.35} with the largest average bias. Derivatives are computed on a grid four times finer. usage: mc14_adverse.py m R"""
