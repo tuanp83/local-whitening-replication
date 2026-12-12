@@ -1,0 +1,1 @@
+Source: Mueller, U. K. and M. W. Watson (2024), Replication files for "Spatial Unit Roots and Spurious Regression", Zenodo, doi:10.5281/zenodo.11199509, CC-BY 4.0. Files copied unchanged from folder Data/.
